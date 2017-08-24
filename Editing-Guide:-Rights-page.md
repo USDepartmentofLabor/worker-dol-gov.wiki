@@ -1,7 +1,6 @@
 Here's annotated front matter data for rights pages:
 
 ```yaml
----
 # Page title
 title: Equality rights
 
